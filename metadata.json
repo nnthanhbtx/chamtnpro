@@ -1,0 +1,6 @@
+{
+  "name": "CHAMTN PRO",
+  "description": "Ứng dụng chấm Phiếu trả lời trắc nghiệm Toán THPT chuẩn Bộ GD&ĐT 2025 (CV 1239, mã đề 4 số) chạy 100% trên trình duyệt.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
